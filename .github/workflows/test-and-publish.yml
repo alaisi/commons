@@ -104,7 +104,7 @@ jobs:
           echo "PKG_CONFIG_PATH=$(brew --prefix sqlite3)/lib/pkgconfig:$(brew --prefix glfw)/lib/pkgconfig:$PKG_CONFIG_PATH" >> $GITHUB_ENV
       - name: Install jank
         run: |
-          brew install jank-lang/jank/jank
+          brew install clojurenative/clojurenative/clojurenative
           jank check-health
       - name: Cache ~/.m2
         uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
